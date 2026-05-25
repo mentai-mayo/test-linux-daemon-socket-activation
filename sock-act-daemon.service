@@ -1,0 +1,7 @@
+[Unit]
+Description=Socket-activation test, written in Rust
+Requires=sock-act-daemon.socket
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/sockactd

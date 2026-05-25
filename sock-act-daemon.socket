@@ -1,0 +1,9 @@
+[Unit]
+Description=Socket-activation test, written in Rust
+
+[Socket]
+ListenStream=%t/sock-act-daemon.sock
+SocketMode=0666
+
+[Install]
+WantedBy=sockets.target

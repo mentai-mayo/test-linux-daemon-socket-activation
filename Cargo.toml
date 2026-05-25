@@ -1,0 +1,16 @@
+[package]
+name = "sock-act-daemon"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nix = { version = "0.31.3", features = ["user"] }
+systemd = "0.10.1"
+
+[[bin]]
+name = "sockactd"
+path = "src/bin/daemon.rs"
+
+[[bin]]
+name = "sock-act-daemon"
+path = "src/bin/client.rs"
