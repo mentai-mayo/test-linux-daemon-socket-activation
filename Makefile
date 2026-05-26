@@ -22,7 +22,7 @@ start:
 status:
 	@echo "=== Socket ==="
 	sudo systemctl status $(SERVICE_NAME).socket || true
-	@echo "\n=== Service ==="
+	@echo "=== Service ==="
 	sudo systemctl status $(SERVICE_NAME).service || true
 
 test:
